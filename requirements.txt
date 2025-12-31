@@ -1,0 +1,47 @@
+# ==============================================
+# Mandarine RAG - Dependencies
+# ==============================================
+# Do not hard-pin versions for flexibility
+
+# FastAPI & Server
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Database
+sqlalchemy[asyncio]
+asyncpg
+psycopg2-binary
+alembic
+
+# Settings & Validation
+pydantic
+pydantic-settings
+
+# Vector Database
+chromadb
+
+# Embeddings (temporary - Gemini)
+google-generativeai
+
+# LLM & Agents (for later steps)
+langchain
+langchain-core
+langchain-text-splitters
+langgraph
+httpx
+
+# File Processing
+python-docx
+pypdf
+python-magic-bin; sys_platform == 'win32'
+python-magic; sys_platform != 'win32'
+
+# Utilities
+python-dotenv
+tenacity
+
+# Development
+pytest
+pytest-asyncio
+httpx
